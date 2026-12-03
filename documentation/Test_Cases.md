@@ -40,4 +40,3 @@ Role-based access control was also verified to ensure that customers cannot acce
 ## 5. Conclusion
 
 The testing process verified the major functionalities of the Java Banking System, including authentication, authorization, PIN validation and transaction processing.
-EOF
